@@ -2,4 +2,4 @@
 .metals/
 .scala-build/
 .bsp/
-.DS_Store/
+.DS_Store
